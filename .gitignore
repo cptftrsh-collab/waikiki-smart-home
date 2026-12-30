@@ -1,0 +1,22 @@
+# Zunächst nur Dokumentation zulassen; weitere Dateien einzeln prüfen und freigeben.
+*
+!*/
+!*.md
+!.gitignore
+!.gitattributes
+# Vertrauliche Arbeitsbereiche auch für Markdown sperren.
+**/.storage/
+**/.cloud/
+**/backups/
+**/private/
+**/raw/
+**/secrets*
+**/.env*
+**/*.key
+**/*.pem
+**/*.db*
+**/*.log
+**/.DS_Store
+
+# Freigegebener eigener Bannerentwurf
+!/assets/waikiki-banner.png
